@@ -9,7 +9,7 @@ import (
 	"time"
 
 	"github.com/xmidt-org/wrp-go/v3"
-	"github.com/xmidt-org/wrpnng"
+	"github.com/rdkcentral/wrpnng"
 )
 
 func mainE() error {
