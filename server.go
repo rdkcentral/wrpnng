@@ -10,11 +10,11 @@ import (
 	"sync"
 	"time"
 
+	"github.com/rdkcentral/wrpnng/internal/processors/stopping"
+	"github.com/rdkcentral/wrpnng/internal/receiver"
+	"github.com/rdkcentral/wrpnng/internal/sender"
 	"github.com/xmidt-org/eventor"
 	"github.com/xmidt-org/wrp-go/v3"
-	"github.com/xmidt-org/wrpnng/internal/processors/stopping"
-	"github.com/xmidt-org/wrpnng/internal/receiver"
-	"github.com/xmidt-org/wrpnng/internal/sender"
 )
 
 var (

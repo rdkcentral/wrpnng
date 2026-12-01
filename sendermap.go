@@ -7,8 +7,8 @@ import (
 	"context"
 	"sync"
 
+	"github.com/rdkcentral/wrpnng/internal/sender"
 	"github.com/xmidt-org/wrp-go/v3"
-	"github.com/xmidt-org/wrpnng/internal/sender"
 )
 
 type limitedSender interface {

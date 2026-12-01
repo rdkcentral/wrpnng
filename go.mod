@@ -1,4 +1,4 @@
-module github.com/xmidt-org/wrpnng
+module github.com/rdkcentral/wrpnng
 
 go 1.26.0
 
