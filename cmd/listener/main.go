@@ -8,8 +8,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/xmidt-org/wrp-go/v3"
 	"github.com/rdkcentral/wrpnng"
+	"github.com/xmidt-org/wrp-go/v3"
 )
 
 func mainE() error {

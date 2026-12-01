@@ -7,10 +7,10 @@ import (
 	"slices"
 	"time"
 
-	"github.com/xmidt-org/wrp-go/v3"
 	"github.com/rdkcentral/wrpnng/internal/filters"
 	"github.com/rdkcentral/wrpnng/internal/processors/stopping"
 	"github.com/rdkcentral/wrpnng/internal/receiver"
+	"github.com/xmidt-org/wrp-go/v3"
 )
 
 // ServerOption is the interface implemented by types that can be used to
