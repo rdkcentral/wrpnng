@@ -7,7 +7,7 @@ import (
 	"errors"
 	"time"
 
-	"github.com/xmidt-org/wrp-go/v3"
+	"github.com/rdkcentral/wrp-go/v3"
 )
 
 // Option is a functional option for configuring a Receiver.

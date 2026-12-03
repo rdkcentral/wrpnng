@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
+	"github.com/rdkcentral/wrp-go/v3"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/wrp-go/v3"
 )
 
 func TestNew(t *testing.T) {

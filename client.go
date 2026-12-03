@@ -9,9 +9,9 @@ import (
 	"net"
 
 	"github.com/rdkcentral/eventor"
+	"github.com/rdkcentral/wrp-go/v3"
 	"github.com/rdkcentral/wrpnng/internal/receiver"
 	"github.com/rdkcentral/wrpnng/internal/sender"
-	"github.com/xmidt-org/wrp-go/v3"
 )
 
 // Client is a WRP <-> nanomsg client.  The client is responsible for sending

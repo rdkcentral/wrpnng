@@ -8,8 +8,8 @@ import (
 	"errors"
 	"testing"
 
+	"github.com/rdkcentral/wrp-go/v3"
 	"github.com/stretchr/testify/assert"
-	"github.com/xmidt-org/wrp-go/v3"
 )
 
 type mockProcessor struct {

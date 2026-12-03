@@ -11,10 +11,10 @@ import (
 	"time"
 
 	"github.com/rdkcentral/eventor"
+	"github.com/rdkcentral/wrp-go/v3"
 	"github.com/rdkcentral/wrpnng/internal/processors/stopping"
 	"github.com/rdkcentral/wrpnng/internal/receiver"
 	"github.com/rdkcentral/wrpnng/internal/sender"
-	"github.com/xmidt-org/wrp-go/v3"
 )
 
 var (
