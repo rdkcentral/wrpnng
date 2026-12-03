@@ -17,6 +17,9 @@ updates:
     open-pull-requests-limit: 10
 
   - package-ecosystem: gomod
+    ignore:
+      - dependency-name: "github.com/ugorji/go/codec"
+        versions: [">= 1.3.0"]  # 1.3 dropped GenHelper; wrp-go v3 codecgen code needs 1.2.x
     directory: /
     schedule:
       interval: daily

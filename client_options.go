@@ -6,7 +6,7 @@ package wrpnng
 import (
 	"errors"
 
-	"github.com/xmidt-org/wrp-go/v3"
+	"github.com/rdkcentral/wrp-go/v3"
 )
 
 // ClientOption is the interface implemented by types that can be used to
