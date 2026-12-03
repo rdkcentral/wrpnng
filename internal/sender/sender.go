@@ -9,7 +9,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/xmidt-org/eventor"
+	"github.com/rdkcentral/eventor"
 	"github.com/xmidt-org/wrp-go/v3"
 	"go.nanomsg.org/mangos/v3"
 	"go.nanomsg.org/mangos/v3/protocol"

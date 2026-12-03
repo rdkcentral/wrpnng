@@ -3,8 +3,8 @@ module github.com/rdkcentral/wrpnng
 go 1.26.0
 
 require (
+	github.com/rdkcentral/eventor v1.0.55
 	github.com/stretchr/testify v1.12.1
-	github.com/xmidt-org/eventor v1.0.52
 	github.com/xmidt-org/wrp-go/v3 v3.7.0
 	go.nanomsg.org/mangos/v3 v3.6.0
 )

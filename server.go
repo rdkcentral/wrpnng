@@ -10,10 +10,10 @@ import (
 	"sync"
 	"time"
 
+	"github.com/rdkcentral/eventor"
 	"github.com/rdkcentral/wrpnng/internal/processors/stopping"
 	"github.com/rdkcentral/wrpnng/internal/receiver"
 	"github.com/rdkcentral/wrpnng/internal/sender"
-	"github.com/xmidt-org/eventor"
 	"github.com/xmidt-org/wrp-go/v3"
 )
 
