@@ -4,7 +4,7 @@ go 1.26.10
 
 require (
 	github.com/rdkcentral/eventor v1.0.55
-	github.com/rdkcentral/wrp-go/v3 v3.7.2
+	github.com/rdkcentral/wrp-go/v3 v3.7.3
 	github.com/stretchr/testify v1.12.1
 	go.nanomsg.org/mangos/v3 v3.6.0
 )
